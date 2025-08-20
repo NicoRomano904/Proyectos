@@ -1,0 +1,669 @@
+body
+{
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif !important;
+}
+
+header, section, footer
+{
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+#cabecera
+{
+    background-image: url(imagenes/cabecera.jpg);
+    width: 1200px;
+    height: 300px;
+    margin: auto;
+}
+
+header
+{
+    height: 100px;
+    background-color: rgb(59, 58, 58);
+    position: sticky;
+    top: 0;
+}
+
+h1
+{
+    margin-top: 80;
+    text-align: center;
+}
+
+#marca
+{
+    width: 300px;
+    height: 100px;
+    float: left;
+}
+
+#cajas
+{
+    width: 700px;
+    height: 80px;
+    float: right;
+    margin: 10px;
+}
+
+#cajas ul
+{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+}
+
+#cajas ul li
+{
+    flex-grow: 1;
+}
+
+#cajas ul li a:hover
+{
+    background-color: blue;
+    border-radius: 50px;
+
+}
+
+#cajas ul li a
+{
+    display: block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    text-align: center;
+    padding: 29px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#sec1
+{
+    height: 1450px;
+}
+
+h2
+{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    font-size: 50px;
+}
+
+.inCurso
+{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    font-size: 50px;
+}
+
+#sec1 p
+{
+    text-align: left;
+    font-size: 20px;
+    text-decoration: none;
+    display: table;
+}
+
+#intro
+{
+    width: 1170px;
+    height: 550px;
+    margin: 20px;
+}
+
+#sec2
+{
+    height: 1200px;
+}
+
+#cajas ul
+{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.fot1
+{
+    width: 1109px;
+    height: 432px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#text1
+{
+    width: 1200px;
+    height: 768px;
+}
+
+#text1 ul a
+{
+    display: inline-block;
+    text-decoration: none;
+    width: 360px;
+    height: 50px;
+    border: 2px solid;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    line-height: 50px;
+    margin-top: 10px;
+}
+
+#text1 ul a:hover
+{
+    background-color: rgb(255, 255, 255);
+}
+
+#sec3
+{
+    height: 800px;
+}
+
+#text2
+{
+    width: 650px;
+    height: 750px;
+    margin: 10px;
+    float: left;
+}
+
+#foto2
+{
+    float: left;
+    width: 500px;
+    height: 750px;
+    margin: 10px;
+    background-image: url(imagenes/imgInfo.jpg);
+}
+
+#text2 p
+{
+    text-align: center;
+    font-size: 20px;
+    margin: 10px;
+}
+
+footer
+{
+    width: 1200px;
+    height: 200px;
+    background-color: rgb(19, 19, 19);
+}
+
+#caja1
+{
+    width: 400px;
+    height: 200px;
+    float: left;
+}
+
+#caja2
+{
+    width: 400px;
+    height: 200px;
+    float: left;
+}
+
+#caja3
+{
+    width: 400px;
+    height: 200px;
+    float: left;
+}
+
+footer p
+{
+    text-decoration: none;
+    text-align: left;
+    font-size: 20px;
+}
+
+#sec4
+{
+    height: 600px;
+}
+
+#fila1
+{
+    height: 600px;
+}
+
+.imgCons
+{
+   height: 599px;
+   width: 599px;
+}
+
+
+input, select, textarea, button
+{
+    margin-bottom: 3px;
+}
+
+/*
+
+
+
+
+
+
+
+*/
+
+@media all and (min-width: 600px) and (max-width: 1200px) 
+{
+    header, section, footer
+    {
+        width: 600px;
+    }
+
+    #cabecera
+    {
+        height: 200px;
+        width: auto;
+    }
+
+    header
+    {
+        height: 150px;
+    }
+
+    h1
+    {
+        margin: 10px;
+        text-align: center;
+    }
+
+    #marca
+    {
+        width: 580px;
+        height: 60px;
+        float: none;
+    }
+
+    #cajas
+    {
+        width: 600px;
+        height: 15px;
+        float: right;
+        margin: 0px;
+    }
+
+    #cajas ul
+    {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+    }
+
+    #cajas ul li
+    {
+        flex-grow: 1;
+    }
+
+    #cajas ul li a:hover
+    {
+        background-color: blue;
+        border-radius: 50px;
+
+    }
+
+    #cajas ul li a
+    {
+        display: block;
+        color: rgb(255, 255, 255);
+        text-decoration: none;
+        text-align: center;
+        padding: 29px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    #sec1
+    {
+        height: 1150px;
+    }
+
+    h2
+    {
+        width: 600px;
+        text-align: center;
+        color: white;
+        font-size: 50px;
+    }
+
+    #sec1 p
+    {
+        width: 600px;
+        text-align: none;
+        font-size: 20px;
+        text-decoration: none;
+        display: table;
+    }
+
+
+    #intro
+    {
+        width: 600px;
+        height: auto;
+        margin: 5px;
+        font-size: 15px;
+    }
+
+
+    #sec2
+    {
+        height: auto;
+    }
+
+    .fot1
+    {
+        width: 600px;
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #text1
+    {
+        width: 600px;
+        height: auto;
+    }
+
+    #text1 ul a
+    {
+        display: inline-block;
+        text-decoration: none;
+        width: 150px;
+        height: 50px;
+        border: 2px solid;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+        line-height: 50px;
+        margin: 10px;
+    }
+
+    
+    #sec3
+    {
+        height: 1200px;
+        width: 600px;
+    }
+
+    #text2
+    {
+        width: 600px;
+        height: 650px;
+        margin: 0;
+        float: left;
+    }
+
+    #text2 p
+    {
+        text-align: center;
+        font-size: 20px;
+        margin: 10px;
+    }
+
+    #foto2
+    {
+        float: right;
+        width: 600px;
+        height: 600px;
+        margin: 0px;
+    }
+
+    #sec4
+    {
+        height: 1200px;
+    }
+
+    #col1
+    {
+        height: 600px;
+        width: 700px;
+    }
+
+    #col2
+    {
+        height: 600px;
+        width: 700px;
+    }
+
+    footer
+    {
+        height: 200px;
+        width: auto;
+    }
+
+    #caja1
+    {
+        width: 200px;
+        height: 200px;
+        float: left;
+    }
+
+    #caja2
+    {
+        width: 200px;
+        height: 200px;
+        float: left;
+    }
+
+    #caja3
+    {
+        width: 200px;
+        height: 200px;
+        float: left;
+    }
+}
+
+/*
+
+  
+
+
+
+
+
+
+
+
+*/
+@media all and (max-width: 599px) 
+{
+    header, section, footer
+    {
+        width: 100%;
+    }
+
+    #cabecera
+    {
+        background-image: url(imagenes/cabecera.jpg);
+        width: 100%;
+        height: auto;
+        margin: auto;
+    }
+
+    header
+    {
+        height: auto;
+        background-color: rgb(59, 58, 58);
+        position: relative;
+    }
+
+    h1
+    {
+        margin-top: 0;
+        text-align: center;
+    }
+
+    #marca
+    {
+        width: 100%;
+        height: auto;
+        float: none;
+        margin: 0px;
+        padding: 3%;
+        box-sizing: border-box;
+    }
+
+    #cajas
+    {
+        width: 100%;
+        height: auto;
+        float: none;
+        margin: 0;
+    }
+
+    #cajas ul
+    {
+        display: block;
+    }
+
+    #cajas ul li
+    {
+        flex-grow: 1;
+    }
+
+    #cajas ul li a:hover
+    {
+        background-color: blue;
+        border-radius: 50px;
+
+    }
+
+    #cajas ul li a
+    {
+        display: block;
+        color: rgb(255, 255, 255);
+        text-decoration: none;
+        text-align: center;
+        padding: 20px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    #sec1
+    {
+        height: auto;
+        width: 100%;
+    }
+
+    h2
+    {
+        width: 100%;
+        height: auto;
+        text-align: none;
+        color: white;
+        font-size: auto;
+    }
+
+    #sec1 p
+    {
+        width: 100%;
+        height: auto;
+        text-align: left;
+        font-size: 17px;
+        text-decoration: none;
+        display: table;
+    }
+
+    #text2 p
+    {
+        width: 100%;
+        height: auto;
+        text-align: center;
+        font-size: 20px;
+        margin: 10px;
+    }
+
+    #intro
+    {
+        width: 90%;
+        height: auto;
+        margin: 10px;
+    }
+
+    #sec2
+    {
+        width: 100%;
+        height: auto;
+    }
+
+    .fot1
+    {
+        width: 400px;
+        height: auto;
+        margin: 10px;
+        margin-right: auto;
+    }
+
+    #text1
+    {
+        width: 100%;
+        height: auto;
+    }
+
+    #sec3
+    {
+        width: 100%;
+        height: auto;
+    }
+
+    #sec4
+    {
+        width: 100%;
+        height: 1000px;
+    }
+
+    #col1
+    {
+        background-image: none;
+    }
+
+    .imgCons
+    {
+        height: auto;
+        width: 100%;
+    }
+
+    #text2
+    {
+        width: 100%;
+        height: 750px;
+        margin: 0;
+        float: none;
+    }
+
+    #foto2
+    {
+        float: none;
+        width: 100%;
+        height: 500px;
+        margin: 0;
+    }
+
+    footer
+    {
+        width: auto;
+        height: auto;
+    }
+
+    #caja1, #caja2, #caja3
+    {
+        width: 100%;
+        background-color: rgb(19, 19, 19);
+    }
+}

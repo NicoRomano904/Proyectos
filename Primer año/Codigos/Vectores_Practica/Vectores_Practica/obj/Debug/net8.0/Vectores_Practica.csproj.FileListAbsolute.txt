@@ -1,0 +1,14 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\bin\Debug\net8.0\Vectores_Practica.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\bin\Debug\net8.0\Vectores_Practica.deps.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\bin\Debug\net8.0\Vectores_Practica.runtimeconfig.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\bin\Debug\net8.0\Vectores_Practica.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\bin\Debug\net8.0\Vectores_Practica.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\obj\Debug\net8.0\Vectores_Practica.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\obj\Debug\net8.0\Vectores_Practica.AssemblyInfoInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\obj\Debug\net8.0\Vectores_Practica.AssemblyInfo.cs
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\obj\Debug\net8.0\Vectores_Practica.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\obj\Debug\net8.0\Vectores_Practica.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\obj\Debug\net8.0\refint\Vectores_Practica.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\obj\Debug\net8.0\Vectores_Practica.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\obj\Debug\net8.0\Vectores_Practica.genruntimeconfig.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Vectores_Practica\Vectores_Practica\obj\Debug\net8.0\ref\Vectores_Practica.dll

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluacion integral</title>
+    <!---CSS Propio--->
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+    <aside id="cabecera"></aside>
+    <header>
+        <div id="marca"> <h1>Full Stack</h1> </div>
+        <nav id="cajas">
+            <ul>
+                <li><a href="#sec1">Cursos</a></li>
+                <li><a href="#sec2">Lenguajes</a></li>
+                <li><a href="#sec3">Info</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="sec1">
+        <div id="intro"> 
+            <h2>Cursos</h2>
+            <p>Conviértete en uno de los Programadores Certificados más buscados en la industria del Software a Nivel Global.</p>
+            <p>Esta Diplomatura fue especialmente diseñado por expertos Universitarios, para capacitarte en el desarrollo de Sistemas Web Dinámicos iniciando con HTML5, CSS3, Javascript y Bootstrap hasta la tecnología más avanzada y utilizada en Internet – PHP y el motor de bases de datos MySQL hasta alcanzar un nivel avanzado.</p>
+            <p>Algunos de los principales temas a abordar son: Maquetación web, Responsive Design, SQL, Variables y Funciones, Bucles y Vectores. El uso de Variables globales, Funciones mysqli_, Integración, funciones para fechas con PHP, Funciones para Crear, Escribir y Leer archivos, Manejo de Imágenes en PHP, Formatos, Marcas de agua, Thumnails, Imágenes dinámicas, Captcha, Concepto, Tipos y Librerías.</p>
+            <p>Programación Orientada a Objetos, Clases, Objetos, Instancias, Operador $this, Herencia, Modelo de Objetos, Polimorfismo, Interfaces, Clases abstractas, MySQLi y PDO, Seguridad, Bibliotecas de clases: Pagination, Adminpro, FPDF, PHPMailer y mucho más…</p>
+        </div>
+    </section>
+
+    <section id="sec2">
+        <div id="foto1"> </div>
+        <div id="text1"> 
+            <ul>
+                <li><a href="#sec2" onclick="muestraHTML()">HTML</a></li>
+                <li><a href="#sec2" onclick="muestraCSS()">CSS</a></li>
+                <li><a href="#sec2" onclick="muestraJava()">JavaScript</a></li>
+            </ul>
+
+        <div id="selectorHTML" style="display: none;">
+            <h2>HTML</h2>
+            <p>HTML, siglas en inglés de HyperText Markup Language, hace referencia al lenguaje de marcado para la elaboración de páginas web</p>
+        </div>
+
+        <div id="selectorCSS" style="display: none;">
+            <h2>CSS</h2>
+            <p>CSS, en español «Hojas de estilo en cascada», es un lenguaje de diseño gráfico para definir y crear la presentación de un documento estructurado escrito en un lenguaje de marcado.</p>
+        </div>
+
+        <div id="selectorJava" style="display: none;">
+            <h2>JavaScript</h2>
+            <p>JavaScript es un lenguaje de programación interpretado, dialecto del estándar ECMAScript. Se define como orientado a objetos, basado en prototipos, imperativo, débilmente tipado y dinámico.</p>
+        </div>
+
+        </div>
+    </section>
+
+    <section id="sec3">
+        <div id="text2">
+            <p id="inCurso"><a href="#sec3" onclick="infCurso()">Información del cursado</a></p>
+            <div id="cont_js" style="display: none;">
+            <h2>
+                <script>
+                    document.write(curso)
+                </script>
+            </h2>    
+            <script id="js7">
+                //document.write('<p>Nombre del estudiante: ' + nombre + '</p>')
+                //document.write('<p>Unidades totales del curso actual: ' + unidadTotal + '</p>')
+                //document.write('<p>Unidades cursadas del curso actual: ' + unidadCursada + '</p>')
+                //document.write('<p>Unidades restantes del curso actual: ' + unidadRestante + '</p>')
+                //document.write('<p>Codigo a dominar: ' + codigo + '</p>')
+                //document.write('<p>Unidad más facil para el usuario: ' + unidadFacil + '</p>')
+                //document.write('<p>Unidad más dificil para el usuario: ' + unidadDificil + '</p>')
+            </script>
+            </div>
+        </div>
+        <div id="foto2"></div>
+    </section>
+
+    <footer>
+        <div id="caja1"></div>
+        <div id="caja2"></div>
+        <div id="caja3"></div>
+    </footer>
+
+<!---JS Unidad 8--->
+<script src="unidad8.js"></script> 
+<!-- JS Unidad 7-->
+<!--<script src="unidad7.js"></script>-->
+
+</body>
+</html>

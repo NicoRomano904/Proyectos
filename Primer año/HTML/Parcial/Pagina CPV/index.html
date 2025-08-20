@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="componentes/estilos.css">
+
+    <!--CSS Biblioteca para iconos de inicio de sesion con google o facebook-->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.12.1/css/all.css" crossorigin="anonymous">
+
+
+    <title>C.P.V.</title>
+</head>
+<body class="bg">
+    <div>
+        <header id="container">
+            <div><h1 id="titulo">C.P.V.</h1></div>
+            <nav>
+            </nav>
+        </header>
+
+      
+        <section id="usu">
+            <div class="cont">
+                <div id="loginFormCont" class="from-background" class="form-box">
+                    <h4>Iniciar Sesion</h4>
+                    <form id="loginForm">
+                        <input type="email" id="emailLog" placeholder="Email" required><p></p>
+                        <input type="password" id="passLog" placeholder="Contraseña" required><p></p>
+                        <input type="submit" value="Ingresar">
+                        
+                    </form>
+                    <p class="sign-up-divider">o iniciar con</p>
+                    <div class="social-media">
+                        <ul class="social-media-icons">
+                            <li class="google"><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                            <li class="facebook"><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                        </ul>
+                    </div>
+                    <div class="login">
+                        <p>¿Necesitas una cuenta? <button id="switchRegister">REGISTRARSE</button></p>
+                        <p class="error" id="loginErrorMessage"></p>
+                    </div>
+                    
+                </div>
+
+                <div id="registerFormCont" class="form-box hidden"> 
+                    <h4>Registro</h4>
+                    <form id="registerForm">
+                        <input type="text" id="nombreReg" placeholder="Nombre" required><p></p>
+                        <input type="email" id="emailReg" placeholder="Email" required><p></p>
+                        <input type="password" id="passReg" placeholder="Contraseña" required><p></p>
+                        <input type="submit" value="Registrar">
+                        
+                    </form>
+                    <p class="sign-up-divider">o registrarse con</p>
+                    <div class="social-media">
+                        <ul class="social-media-icons">
+                            <li class="google"><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                            <li class="facebook"><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                        </ul>
+                    </div>
+                    <div class="login">
+                        <p>¿Ya tienes una cuenta? <button id="switchLogin">INICIA SESION</button></a></p>
+                        <p class="error" id="registerErrorMessage"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script src="componentes/script.js"></script>
+</body>
+</html>

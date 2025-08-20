@@ -1,0 +1,14 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\bin\Debug\net8.0\Practicas_Con_Los_Pibes.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\bin\Debug\net8.0\Practicas_Con_Los_Pibes.deps.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\bin\Debug\net8.0\Practicas_Con_Los_Pibes.runtimeconfig.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\bin\Debug\net8.0\Practicas_Con_Los_Pibes.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\bin\Debug\net8.0\Practicas_Con_Los_Pibes.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\obj\Debug\net8.0\Practicas_Con_Los_Pibes.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\obj\Debug\net8.0\Practicas_Con_Los_Pibes.AssemblyInfoInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\obj\Debug\net8.0\Practicas_Con_Los_Pibes.AssemblyInfo.cs
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\obj\Debug\net8.0\Practicas_Con_Los_Pibes.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\obj\Debug\net8.0\Practicas_Con_Los_Pibes.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\obj\Debug\net8.0\refint\Practicas_Con_Los_Pibes.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\obj\Debug\net8.0\Practicas_Con_Los_Pibes.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\obj\Debug\net8.0\Practicas_Con_Los_Pibes.genruntimeconfig.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_Con_Los_Pibes\Practicas_Con_Los_Pibes\obj\Debug\net8.0\ref\Practicas_Con_Los_Pibes.dll

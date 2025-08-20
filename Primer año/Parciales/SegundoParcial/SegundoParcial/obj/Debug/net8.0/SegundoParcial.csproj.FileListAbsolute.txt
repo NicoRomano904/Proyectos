@@ -1,0 +1,14 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\bin\Debug\net8.0\SegundoParcial.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\bin\Debug\net8.0\SegundoParcial.deps.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\bin\Debug\net8.0\SegundoParcial.runtimeconfig.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\bin\Debug\net8.0\SegundoParcial.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\bin\Debug\net8.0\SegundoParcial.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\obj\Debug\net8.0\SegundoParcial.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\obj\Debug\net8.0\SegundoParcial.AssemblyInfoInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\obj\Debug\net8.0\SegundoParcial.AssemblyInfo.cs
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\obj\Debug\net8.0\SegundoParcial.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\obj\Debug\net8.0\SegundoParcial.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\obj\Debug\net8.0\refint\SegundoParcial.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\obj\Debug\net8.0\SegundoParcial.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\obj\Debug\net8.0\SegundoParcial.genruntimeconfig.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\SegundoParcial\SegundoParcial\obj\Debug\net8.0\ref\SegundoParcial.dll

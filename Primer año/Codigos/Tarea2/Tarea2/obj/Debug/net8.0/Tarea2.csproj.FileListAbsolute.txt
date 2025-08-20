@@ -1,0 +1,14 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\bin\Debug\net8.0\Tarea2.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\bin\Debug\net8.0\Tarea2.deps.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\bin\Debug\net8.0\Tarea2.runtimeconfig.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\bin\Debug\net8.0\Tarea2.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\bin\Debug\net8.0\Tarea2.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\obj\Debug\net8.0\Tarea2.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\obj\Debug\net8.0\Tarea2.AssemblyInfoInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\obj\Debug\net8.0\Tarea2.AssemblyInfo.cs
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\obj\Debug\net8.0\Tarea2.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\obj\Debug\net8.0\Tarea2.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\obj\Debug\net8.0\refint\Tarea2.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\obj\Debug\net8.0\Tarea2.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\obj\Debug\net8.0\Tarea2.genruntimeconfig.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2\Tarea2\obj\Debug\net8.0\ref\Tarea2.dll

@@ -1,0 +1,33 @@
+.caja-roja {
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    position: top;
+    margin-top: 100px;
+    margin-left: 100px;
+}
+
+.caja-imagen {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-image: url('imagenes/Gaseosa-Coca-Cola-500-Cc-COCA-COLA-X500ML-1-3024.jpg'); 
+    background-size: cover;
+    background-position: center;
+    margin-top: 100px;
+    margin-left: 900px;
+}
+
+.caja-texto {
+    
+    padding: 20px;
+    margin: 500px;
+}
+
+.centrado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    margin: 0;
+}

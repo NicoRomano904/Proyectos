@@ -1,0 +1,14 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\bin\Debug\net8.0\Tarea2puntoB.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\bin\Debug\net8.0\Tarea2puntoB.deps.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\bin\Debug\net8.0\Tarea2puntoB.runtimeconfig.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\bin\Debug\net8.0\Tarea2puntoB.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\bin\Debug\net8.0\Tarea2puntoB.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\obj\Debug\net8.0\Tarea2puntoB.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\obj\Debug\net8.0\Tarea2puntoB.AssemblyInfoInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\obj\Debug\net8.0\Tarea2puntoB.AssemblyInfo.cs
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\obj\Debug\net8.0\Tarea2puntoB.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\obj\Debug\net8.0\Tarea2puntoB.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\obj\Debug\net8.0\refint\Tarea2puntoB.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\obj\Debug\net8.0\Tarea2puntoB.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\obj\Debug\net8.0\Tarea2puntoB.genruntimeconfig.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Tarea2puntoB\Tarea2puntoB\obj\Debug\net8.0\ref\Tarea2puntoB.dll

@@ -1,0 +1,10 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\obj\Debug\Practicas_winform.csproj.AssemblyReference.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\obj\Debug\Practicas_winform.Form1.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\obj\Debug\Practicas_winform.Properties.Resources.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\obj\Debug\Practicas_winform.csproj.GenerateResource.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\obj\Debug\Practicas_winform.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\bin\Debug\Practicas_winform.exe.config
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\bin\Debug\Practicas_winform.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\bin\Debug\Practicas_winform.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\obj\Debug\Practicas_winform.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas_winform\Practicas_winform\obj\Debug\Practicas_winform.pdb

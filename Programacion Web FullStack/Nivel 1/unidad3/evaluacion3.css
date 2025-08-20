@@ -1,0 +1,47 @@
+body
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1
+{
+    color: #4287f5;
+    text-align: center;
+}
+
+h2
+{
+    color: #9ed97e;
+    background-color: #215703;
+}
+
+.txt_morado
+{
+    color: #b21eba;
+    text-align: end;
+    font-weight: bold;
+}
+
+.txt_amarillo
+{
+    color: #fab339;
+    font-weight: bold;
+}
+
+a:hover
+{
+    background-color: #dcde26;
+}
+
+ul a {
+    display: inline-block;
+    text-decoration: none;
+    width: 200px;
+    height: 50px;
+    border: 2px solid #b00202;
+    color: #b00202;
+    font-weight: bold;
+    text-align: center;
+    line-height: 50px;
+    background-color: #fdff8f;
+}

@@ -1,0 +1,53 @@
+1. ¿Cuáles son los nombres y la apellido de cada uno de los usuarios?
+
+2. ¿Cuál es el apellido y el email de cada uno de los usuarios? (Tener en cuenta el nombre de los campos en la tabla)
+
+3. ¿Cuál es el nombre, el apellido y la edad de todos los usuarios registrados por Facebook?
+
+4. ¿Cuáles son los usuarios (nombre y apellido) de más de 35 años?
+
+5. ¿Cuál es el nombre y el email de las personas que se registraron a través de Facebook o Twitter?
+
+6. ¿Quiénes son los usuarios (id_us, nombre, apellido) que dejaron vacío el campo edad?
+
+7. ¿Quiénes son los usuarios (todos los campos) que se registraron a través de Google y tienen más de 25 años?
+
+8. Eliminar el usuario con id_us 8
+
+9. Agregar un usuario a la lista con los siguientes datos:
+
+id_us = el correspondiente según el autoincremento
+
+nombre = Tomás
+
+apellido = Ochoa
+
+registro = Facebook
+
+edad = 28
+
+correo = tomasochoa@gmail.com
+
+10. Modificar el email del usuario con id_us 5 a alfredo.lonn@yahoo.com.ar
+
+Desarrollo
+
+1. SELECT nombre, apellido FROM usuarios
+
+2. SELECT nombre, apellido, correo FROM usuarios
+
+3. SELECT nombre, apellido, edad FROM usuarios WHERE registro = 'Facebook'
+
+4. SELECT nombre, apellido FROM usuarios WHERE edad > 35
+
+5. SELECT nombre, correo FROM usuarios WHERE registro = 'Facebook' OR 'Twitter'
+
+6. SELECT id_us, nombre, apellido FROM usuarios ORDER BY edad LIMIT 2   
+
+7. SELECT * FROM usuarios WHERE registro = 'Google' AND edad > 25
+
+8. DELETE FROM usuarios WHERE id_us = 8
+
+9. INSERT INTO usuarios VALUES (DEFAULT, 'Tomás', 'Ochoa', 'Facebook', 28, 'tomasochoa@gmail.com')
+
+10. UPDATE usuarios SET correo = 'alfredo.lonn@yahoo.com.ar' WHERE id_us = 5

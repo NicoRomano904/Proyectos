@@ -1,0 +1,15 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\bin\Debug\TrabajoPractico.exe.config
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\bin\Debug\TrabajoPractico.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\bin\Debug\TrabajoPractico.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.csproj.AssemblyReference.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.Form1.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.Properties.Resources.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.csproj.GenerateResource.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.Ejercicio_1.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.Ejercicio_2.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.Ejercicio_3.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.Ejercicio_4.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\TrabajoPractico\TrabajoPractico\obj\Debug\TrabajoPractico.Ejercicio_5.resources

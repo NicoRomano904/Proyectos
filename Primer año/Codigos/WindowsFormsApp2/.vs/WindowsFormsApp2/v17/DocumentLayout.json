@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UTN PROGRAMACION\\Primer a\u00F1o\\Primer cuatrimestre\\Programacion I\\Codigos\\WindowsFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9018411-6295-416F-A4E1-ED357410D56F}|WindowsFormsApp2\\WindowsFormsApp2.csproj|d:\\utn programacion\\primer a\u00F1o\\primer cuatrimestre\\programacion i\\codigos\\windowsformsapp2\\windowsformsapp2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B9018411-6295-416F-A4E1-ED357410D56F}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\UTN PROGRAMACION\\Primer a\u00F1o\\Primer cuatrimestre\\Programacion I\\Codigos\\WindowsFormsApp2\\WindowsFormsApp2\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\Form1.cs",
+              "ToolTip": "D:\\UTN PROGRAMACION\\Primer a\u00F1o\\Primer cuatrimestre\\Programacion I\\Codigos\\WindowsFormsApp2\\WindowsFormsApp2\\Form1.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "WindowsFormsApp2\\Form1.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T14:40:09.461Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

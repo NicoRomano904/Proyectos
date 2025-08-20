@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statistics</title>
+  <style>
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+    }
+    .box {
+      width: 60%;
+      padding: 20px;
+      margin: 10px;
+      border: 1px solid #ccc;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body>
+    <h1>Statistics</h1>
+    <div class="container" style="flex-direction: column;">
+      <div class="box">Formula: Mean = (Σx) / n</div>
+      <div class="box">Formula: Variance = Σ(x - μ)² / n</div>
+      <div class="box" id="result"></div>
+    </div>
+    <button onclick="goBack()">Volver</button>
+    <script>
+      const values = [2, 4, 6, 8];
+      const mean = values.reduce((a, b) => a + b, 0) / values.length;
+      document.getElementById("result").innerText = `Mean: ${mean.toFixed(2)}`;
+  
+      function goBack() {
+        window.location.href = "dashboard.html";
+      }
+    </script>
+  </body>
+</html>
+
+function calcularPoisson() {
+  const lambda = parseFloat(document.getElementById('lambda').value);
+  const k = parseInt(document.getElementById('k').value);
+
+  if (isNaN(lambda) || isNaN(k) || k < 0) {
+document.getElementById('resultado').textContent =
+'Por favor, ingresa valores válidos.';
+return;
+  }
+
+    const probabilidad = (Math.pow(lambda, k) * Math.exp(-lambda)) / factorial(k);
+    document.getElementById('resultado').textContent = 'Probabilidad de ' + k + ' eventos: ' + probabilidad.toFixed(4);
+}
+
+function factorial(n) {
+    if (n === 0 || n === 1) return 1;
+    let resultado = 1;
+    for (let i = 2; i <= n; i++) {
+        resultado *= i;
+    }
+    return resultado;
+}

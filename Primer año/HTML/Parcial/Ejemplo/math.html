@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mathematics</title>
+  <style>
+    .container {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+    .box {
+      width: 30%;
+      padding: 20px;
+      border: 1px solid #ccc;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body>
+    <h1>Mathematics</h1>
+    <div class="container">
+      <div class="box">Formula 1: Area of Circle (πr²)</div>
+      <div class="box">Formula 2: Pythagoras (a² + b² = c²)</div>
+      <div class="box" id="result"></div>
+    </div>
+    <button onclick="goBack()">Volver</button>
+    <script>
+      const radius = 5;
+      const area = Math.PI * Math.pow(radius, 2);
+      document.getElementById("result").innerText = `Area of Circle: ${area.toFixed(2)}`;
+  
+      function goBack() {
+        window.location.href = "dashboard.html";
+      }
+    </script>
+  </body>
+</html>

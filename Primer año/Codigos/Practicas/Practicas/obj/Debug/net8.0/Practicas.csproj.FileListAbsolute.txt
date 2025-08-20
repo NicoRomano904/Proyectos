@@ -1,0 +1,14 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\bin\Debug\net8.0\Practicas.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\bin\Debug\net8.0\Practicas.deps.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\bin\Debug\net8.0\Practicas.runtimeconfig.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\bin\Debug\net8.0\Practicas.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\bin\Debug\net8.0\Practicas.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\obj\Debug\net8.0\Practicas.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\obj\Debug\net8.0\Practicas.AssemblyInfoInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\obj\Debug\net8.0\Practicas.AssemblyInfo.cs
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\obj\Debug\net8.0\Practicas.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\obj\Debug\net8.0\Practicas.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\obj\Debug\net8.0\refint\Practicas.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\obj\Debug\net8.0\Practicas.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\obj\Debug\net8.0\Practicas.genruntimeconfig.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Practicas\Practicas\obj\Debug\net8.0\ref\Practicas.dll

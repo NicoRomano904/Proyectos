@@ -1,0 +1,10 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\bin\Debug\Trabajo_Practico_2.exe.config
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\bin\Debug\Trabajo_Practico_2.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\bin\Debug\Trabajo_Practico_2.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\obj\Debug\Trabajo_Practico_2.csproj.AssemblyReference.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\obj\Debug\Trabajo_Practico_2.Form1.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\obj\Debug\Trabajo_Practico_2.Properties.Resources.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\obj\Debug\Trabajo_Practico_2.csproj.GenerateResource.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\obj\Debug\Trabajo_Practico_2.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\obj\Debug\Trabajo_Practico_2.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_2\Trabajo_Practico_2\obj\Debug\Trabajo_Practico_2.pdb

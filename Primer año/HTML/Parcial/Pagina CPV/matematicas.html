@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="componentes/estilos.css">
+
+    <title>C.P.V.</title>
+</head>
+<body>
+    <div>
+        <header id="container">
+            <div><h1 id="titulo"><a href="menu.html">C.P.V.</a></h1></div>
+                <p id="IR"></p>                
+            <nav>
+            <ul>
+                <li><a href="estadisticas.html">Probabilidad y Estadisticas</a></li>
+                <li><a href="matematicas.html">Matematicas</a></li>
+            </ul>
+            </nav>
+        </header>
+        <section id="math" class="calc">
+            <h2>&nbsp; Formula Matematica</h2>
+            <section>
+                <p>En matemáticas, el teorema de Pitágoras es una relación en geometría euclidiana entre los tres lados de un triángulo rectángulo. Afirma que el área del cuadrado cuyo lado es la hipotenusa (el lado opuesto al ángulo recto) es igual a la suma de las áreas de los cuadrados cuyos lados son los catetos (los otros dos lados que no son la hipotenusa). Este teorema se puede escribir como una ecuación que relaciona las longitudes de los lados 'a', 'b' y 'c'. Es la proposición más conocida entre las que tienen nombre propio en la matemática. El teorema de Pitágoras establece que, en todo triángulo rectángulo, la longitud de la hipotenusa es igual a la raíz cuadrada de la suma del área de los cuadrados de las respectivas longitudes de los catetos.
+            
+            <div class="box">
+                Formula: <var>a² + b² = c²</var>
+            </div>
+            <div class="box">
+            Ingrese los valores:
+                <form id="pitagoras">
+                    a: <input type="number" name="" method="a" id="a" required><br>
+                    b: <input type="number" name="" method="b" id="b" required><br>
+                    <input type="submit" value="Calcular">
+                </form>
+            </div>
+            <div class="box" id="resp"></div>
+
+            </section>
+
+
+        </section>
+        <script>
+            const form = document.getElementById("pitagoras");
+            const resp = document.getElementById("resp");
+            
+            document.getElementById("resp").innerText = 'La respuesta es: ';
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                const A = document.getElementById("a").value;
+                const B = document.getElementById("b").value;
+
+                const pit = Math.sqrt(Math.pow(A, 2) + Math.pow(B, 2));
+                resp.innerText = 'La respuesta es: '+ pit;
+            });
+
+            
+        </script>
+    </div>
+</body>
+</html>

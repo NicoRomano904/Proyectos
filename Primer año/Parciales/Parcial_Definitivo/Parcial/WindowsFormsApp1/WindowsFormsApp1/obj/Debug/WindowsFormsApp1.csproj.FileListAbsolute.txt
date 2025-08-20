@@ -1,0 +1,101 @@
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Confirmacion_Compra.resources
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Ingreso_Cliente.resources
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Form2.resources
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Interfaz_Cliente.resources
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Interfaz_Empleado.resources
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Menu.resources
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Registro_Client.resources
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Registro_Emp.resources
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Rick_\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Confirmacion_Compra.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Ingreso_Cliente.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Form2.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Interfaz_Cliente.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Interfaz_Empleado.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Menu.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Registro_Client.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Registro_Emp.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Confirmacion_Compra.resources
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Ingreso_Cliente.resources
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Form2.resources
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Interfaz_Cliente.resources
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Interfaz_Empleado.resources
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Menu.resources
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Registro_Client.resources
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Registro_Emp.resources
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Rick_\source\repos\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Confirmacion_Compra.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Ingreso_Cliente.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Interfaz_Cliente.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Interfaz_Empleado.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Menu.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Registro_Client.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Registro_Emp.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.CP.Ingreso_Empleado.resources
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Protobuf.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\K4os.Compression.LZ4.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\K4os.Hash.xxHash.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\MySql.Data.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Buffers.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.IO.Pipelines.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Memory.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Numerics.Vectors.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\ZstdSharp.dll
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\BouncyCastle.Cryptography.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Protobuf.pdb
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Protobuf.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\K4os.Compression.LZ4.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\K4os.Hash.xxHash.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\MySql.Data.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Buffers.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.IO.Pipelines.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Memory.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Numerics.Vectors.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\UTN PROGRAMACION\Primer año\Segundo cuatrimestre\Programacion 2\Parcial_Definitivo\Parcial\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date

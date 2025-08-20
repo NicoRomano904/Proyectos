@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Practicas_Con_Los_Pibes/1.0.0": {
+        "runtime": {
+          "Practicas_Con_Los_Pibes.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Practicas_Con_Los_Pibes/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

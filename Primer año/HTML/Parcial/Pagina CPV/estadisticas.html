@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="componentes/estilos.css">
+
+    <title>C.P.V.</title>
+</head>
+<body>
+    <div>
+        <header id="container">
+            <div><h1 id="titulo"><a href="menu.html">C.P.V.</a></h1></div>
+                <p id="IR"></p>                
+            <nav>
+            <ul>
+                <li><a href="estadisticas.html">Probabilidad y Estadisticas</a></li>
+                <li><a href="matematicas.html">Matematicas</a></li>
+            </ul>
+            </nav>
+        </header>
+        <section id="prob" class="calc">
+            <h2>&nbsp;Probabilidad y Estadisticas</h2>
+            <section>
+                <p> 
+                    En teoría de la probabilidad y estadística, la distribución binomial o distribución binómica es una distribución de probabilidad discreta que cuenta el número de éxitos en una secuencia de <var>n</var> ensayos de Bernoulli independientes entre sí con una probabilidad fija <var>p</var> de ocurrencia de éxito entre los ensayos. Un experimento de Bernoulli se caracteriza por ser dicotómico, esto es, solo dos resultados son posibles, a uno de estos se le denomina “éxito” y tiene una probabilidad de ocurrencia <var>p</var> y al otro se le denomina “fracaso” y tiene una probabilidad <var>q = 1 - p</var><br>
+                    La distribución binomial se utiliza con frecuencia para modelizar el número de aciertos en una muestra de tamaño <var>n</var> extraída con reemplazo de una población de tamaño <var>N</var>. Si el muestreo se realiza sin reemplazo, las extracciones no son independientes, por lo que la distribución resultante es una distribución hipergeométrica, no una distribución binomial. Sin embargo, para <var>N</var> mucho mayores que <var>n</var>, la distribución binomial sigue siendo una buena aproximación, y se utiliza ampliamente.
+                </p>
+                    <div class="box">
+                        Formula: <var>P(X = k) = ( <sup>n</sup><sub>k</sub> ) p<sub>k</sub> q <sup>n - k</sup></var>
+                    </div>
+                    <div class="box">
+                    Ingrese los valores:
+                        <form id="binomialForm">
+                            Probabilidad de éxito (p): <input type="number" id="p" step="0.01" min="0" max="1" required><br>
+                            Número de ensayos (n): <input type="number" min="0" id="n" min="0" required><br>
+                            Éxitos deseados (k): <input type="number" id="k" min="0" required><br>
+                            <input type="submit" value="Calcular">
+                        </form>
+                    </div>
+                    <div class="box" id="result">La probabilidad de k éxitos en n ensayos con p = p es: </div>
+            </section>
+
+
+        </section>
+
+        <script>
+            // Función para calcular el factorial
+            function factorial(num) {
+                if (num === 0 || num === 1) return 1;
+                return num * factorial(num - 1);
+            }
+    
+            // Función para calcular el coeficiente binomial (nCk)
+            function binomialCoefficient(n, k) {
+                return factorial(n) / (factorial(k) * factorial(n - k));
+            }
+    
+            // Fórmula de distribución binomial
+            function binomialDistribution(n, k, p) {
+                const q = 1 - p;                                    // Probabilidad de fracaso
+                const coeff = binomialCoefficient(n, k);
+                return coeff * Math.pow(p, k) * Math.pow(q, n - k);
+            }
+    
+            // Calculo
+            const form = document.getElementById("binomialForm");
+            form.addEventListener("submit", (e) => {
+                e.preventDefault(); 
+    
+                const n = parseInt(document.getElementById("n").value);
+                const k = parseInt(document.getElementById("k").value);
+                const p = parseFloat(document.getElementById("p").value);
+    
+                if (k > n) {
+                    document.getElementById("result").innerText = 
+                        "Error: k no puede ser mayor que n.";
+                    return;
+                }
+    
+                const result = binomialDistribution(n, k, p);
+                document.getElementById("result").innerText = `La probabilidad de ${k} éxitos en ${n} ensayos con p = ${p} es: ${result.toFixed(6)}`;
+            });
+        </script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\bin\Debug\Trabajo_Practico_WinForms.exe.config
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\bin\Debug\Trabajo_Practico_WinForms.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\bin\Debug\Trabajo_Practico_WinForms.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\obj\Debug\Trabajo_Practico_WinForms.csproj.AssemblyReference.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\obj\Debug\Trabajo_Practico_WinForms.Form1.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\obj\Debug\Trabajo_Practico_WinForms.Properties.Resources.resources
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\obj\Debug\Trabajo_Practico_WinForms.csproj.GenerateResource.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\obj\Debug\Trabajo_Practico_WinForms.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\obj\Debug\Trabajo_Practico_WinForms.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Trabajo_Practico_WinForms\Trabajo_Practico_WinForms\obj\Debug\Trabajo_Practico_WinForms.pdb

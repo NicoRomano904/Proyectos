@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|c:\\users\\rick_\\source\\repos\\parcial\\windowsformsapp1\\windowsformsapp1\\cp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\windowsformsapp1\\cp\\registro client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\registro client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\windowsformsapp1\\cp\\interfaz empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\interfaz empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\windowsformsapp1\\cp\\interfaz empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\interfaz empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\windowsformsapp1\\cp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\windowsformsapp1\\cp\\interfaz cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\interfaz cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\windowsformsapp1\\cp\\ingreso emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\ingreso emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\windowsformsapp1\\cp\\ingreso cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\ingreso cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\windowsformsapp1\\cp\\confirmacion compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\confirmacion compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\windowsformsapp1\\cp\\ingreso cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F9A6F96-EDD8-4ED9-99CB-F0BF59EDD65F}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\cp\\ingreso cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 305,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Menu.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Menu.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Menu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Menu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T03:17:36.787Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Registro Client.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Registro Client.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Registro Client.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Registro Client.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Registro Client.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T19:10:19.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Menu.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Menu.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Menu.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Menu.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T15:15:31.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Interfaz Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Interfaz Empleado.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Interfaz Empleado.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Interfaz Empleado.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Interfaz Empleado.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAApwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T15:03:24.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Interfaz Empleado.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Interfaz Empleado.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Interfaz Empleado.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Interfaz Empleado.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Interfaz Empleado.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T14:54:55.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Interfaz Cliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Interfaz Cliente.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Interfaz Cliente.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Interfaz Cliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Interfaz Cliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T14:54:53.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ingreso Emp.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Ingreso Emp.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Ingreso Emp.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Ingreso Emp.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Ingreso Emp.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T14:54:50.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Confirmacion Compra.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Confirmacion Compra.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Confirmacion Compra.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Confirmacion Compra.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Confirmacion Compra.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T14:54:45.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Ingreso Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Ingreso Cliente.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Ingreso Cliente.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Ingreso Cliente.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Ingreso Cliente.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwDcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T03:18:06.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ingreso Cliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Ingreso Cliente.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CP\\Ingreso Cliente.cs",
+              "ToolTip": "C:\\Users\\Rick_\\source\\repos\\Parcial\\WindowsFormsApp1\\WindowsFormsApp1\\CP\\Ingreso Cliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsFormsApp1\\CP\\Ingreso Cliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T03:18:05.342Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

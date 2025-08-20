@@ -1,0 +1,41 @@
+1. Listar el detalle (idFactura, idProducto, monto) de todas las compras (tabla facturas) del cliente nro. 1
+
+2. Listar todas las facturas de todos los clientes
+
+3. Listar el detalle (todos los campos de Productos y Facturas) de todas las compras de los clientes
+
+4. Listar los clientes que aún no hayan realizado compras (tabla Facturas) utilizando el JOIN apropiado 
+
+5. Clientes que no hayan hecho compras ( ídem 4 pero mediante una subconsulta)
+
+6. Listar la/s compras con mayor descuento realizado (subconsulta)
+
+7. Listar la/s compras con menor descuento realizado (subconsulta)
+
+8. Listar los clientes que hayan realizado compras (subconsulta)
+
+9. Listar el/los códigos de producto de mayor valor (tabla Productos)
+
+10. Eliminar todos los elementos de la tabla Productos
+
+Desarrollo
+
+1. SELECT facturas.idFactura, facturas.idProducto, facturas.idCliente FROM facturas WHERE facturas.idCliente = 1
+
+2. SELECT * FROM facturas INNER JOIN clientes ON facturas.idCliente = clientes.idCliente
+
+3. SELECT * FROM facturas INNER JOIN productos
+
+4. SELECT * FROM facturas RIGHT JOIN clientes ON clientes.idCliente = facturas.idCliente
+
+5. SELECT * FROM clientes WHERE clientes.idCliente NOT IN (SELECT idCliente FROM facturas)
+
+6. SELECT * FROM facturas WHERE descuento = (SELECT MAX(descuento) FROM facturas)
+
+7. SELECT * FROM facturas WHERE descuento = (SELECT MIN(descuento) FROM facturas)
+
+8. SELECT * FROM clientes WHERE clientes.idCliente IN (SELECT idCliente FROM facturas)
+
+9. SELECT * FROM productos ORDER BY precio DESC
+
+10. DELETE FROM productos

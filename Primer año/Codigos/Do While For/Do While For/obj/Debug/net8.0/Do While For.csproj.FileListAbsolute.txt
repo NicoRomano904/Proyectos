@@ -1,0 +1,14 @@
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\bin\Debug\net8.0\Do While For.exe
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\bin\Debug\net8.0\Do While For.deps.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\bin\Debug\net8.0\Do While For.runtimeconfig.json
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\bin\Debug\net8.0\Do While For.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\bin\Debug\net8.0\Do While For.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\obj\Debug\net8.0\Do While For.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\obj\Debug\net8.0\Do While For.AssemblyInfoInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\obj\Debug\net8.0\Do While For.AssemblyInfo.cs
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\obj\Debug\net8.0\Do While For.csproj.CoreCompileInputs.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\obj\Debug\net8.0\Do While For.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\obj\Debug\net8.0\refint\Do While For.dll
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\obj\Debug\net8.0\Do While For.pdb
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\obj\Debug\net8.0\Do While For.genruntimeconfig.cache
+D:\UTN PROGRAMACION\Primer año\Primer cuatrimestre\Programacion I\Codigos\Do While For\Do While For\obj\Debug\net8.0\ref\Do While For.dll
